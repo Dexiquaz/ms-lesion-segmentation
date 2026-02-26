@@ -77,7 +77,6 @@ pip install -r requirements.txt
 This project uses the **MSLesSeg dataset** — a longitudinal MS lesion segmentation dataset with FLAIR MRI volumes and expert lesion masks.
 
 **Download:** [MSLesSeg on Zenodo](https://zenodo.org/records/8376078)  
-**Paper:** [Data in Brief, 2023](https://www.sciencedirect.com/science/article/pii/S2352340923009162)
 
 After downloading and extracting, the dataset should be organised as follows:
 
