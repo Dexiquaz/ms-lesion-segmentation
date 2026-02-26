@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# Model checkpoints — keep folder structure but not actual weights
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Outputs — keep folder structure but not generated files
+outputs/*
+!outputs/.gitkeep
+
+# Data (NEVER commit patient imaging data)
+data/
+*.nii
+*.nii.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
